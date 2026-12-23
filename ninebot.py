@@ -271,8 +271,6 @@ class NineBot:
 
 
 if __name__ == '__main__':
-    t = "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjQ4MzQxMzMyNDY5MDkyMzUyIiwiYXVkaWVuY2UiOiJtb2JpbGUiLCJ1c2VyX25hbWUiOiJudl80NDk2MDc2NzUxIiwiY2xpZW50X2lkIjoidmVoaWNsZV9hcHBfcHJvZCIsInJlZ19kYXRlIjoxNzE3NjY5MzY2LCJhdWQiOlsiaW90LXdlYmFwcCJdLCJhcmVhQ29kZSI6Ijg2IiwicGhvbmUiOiIxNTAxMTYxMTYxOCIsInNjb3BlIjpbInJlYWQiXSwiZXhwIjoxNzk5MTQyOTMzLCJyZWdpb24iOiJiaiIsImp0aSI6ImczRjJvV05fMWFMeXMyRkttWXNxYWIwcTU5MCIsImVtYWlsIjpudWxsfQ.hqbEE2ru8BFwkziQoHOZnAWcz4DtAMNSTziuAIl4houDgt8MWf5WtsZIksxuTo7a43MTqChIc1-X9cGKSq8QnT-DykUmj7waFlRZ6zmghOo1wOf5Ic1y2T2Q59fsU3mqHQnOum3OhZNSDUdsMdxzKvAX1KzNxRNJ50kDmkTParo"
-    nb = NineBot('测试账号', "C61213C2-1A34-43DA-A12A-D2A1444AE9F8", t)
     try :
         if 'nb_token' in os.environ:
             nb_token = re.split("@|&", os.environ.get("nb_token"))
